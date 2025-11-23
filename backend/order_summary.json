@@ -1,0 +1,7 @@
+{
+    "drinkType": "cappucino",
+    "size": "medium",
+    "milk": "almond milk",
+    "extras": ["medium sweetness", "extra foam"],
+    "name": "shreyansh"
+}
